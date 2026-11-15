@@ -1,8 +1,8 @@
 class Trails < Formula
   desc "Run AI coding agents in tmux, grouped by workspace, reachable from any editor"
   homepage "https://github.com/gunasekar/trails"
-  url "https://github.com/gunasekar/trails/archive/refs/tags/v1.24.2.tar.gz"
-  sha256 "ea63242c2617fa09daef8b3a2a4fa7849d4465692265a3fe7e5534dc019c341e"
+  url "https://github.com/gunasekar/trails/archive/refs/tags/v1.24.3.tar.gz"
+  sha256 "4f60add7dad7b79c9e7ca453c159845b627386c3622740b759b34b9e063d8f4f"
   license "MIT"
   head "https://github.com/gunasekar/trails.git", branch: "main"
 
